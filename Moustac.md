@@ -1,4 +1,18 @@
-# Moustac ![](https://i.imgur.com/ZlVqA7m.png)![](https://i.imgur.com/4Hoz51F.png)
+# Moustac 
+
+### Información general
+| Datos |  |
+| :---: | :---: | 
+|**Categoría**|Despertador| 
+|**Tipo**|![](https://i.imgur.com/ZlVqA7m.png) ![](https://i.imgur.com/4Hoz51F.png)| 
+|**Habilidad**|Madrugar / Pararrayos| 
+|**Hab. oculta**|Alarmador| 
+|**Peso**|20kg| 
+|**Altura**|0.3m| 
+|**Grupos huevo**|Mineral| 
+|**Sexo**|Sin sexo| 
+|**Color**|Gris| 
+ 
 
 ### Estadísticas Base
 
