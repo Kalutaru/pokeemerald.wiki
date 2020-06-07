@@ -10,7 +10,21 @@
 
 | Nivel | Movimiento |
 | :---: | :---: | 
-| | | 
+|1|Fortaleza| 
+|1|Placaje| 
+|6|Eco Metálico| 
+|10|Lengüetazo| 
+|14|Supersónico| 
+|18|Alboroto| 
+|23|Espabila| 
+|28|Chirrido| 
+|33|Onda Trueno| 
+|39|Vozarrón| 
+|43|Campana Cura| 
+|48|Cambio Marcha|
+|53|Cabezahierro|
+|59|Estruendo| 
+
 
 
 
