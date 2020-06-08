@@ -10,8 +10,8 @@ Los ataques de tipo sonido utilizados por el usuario aumentan su potencia en un 
 
 ## Malhablado
 ### Descripción
-Malhablado hace que el poseedor de la habilidad aplique el efecto de mofa con un 30% de probabilidades al ser golpeado.
-### Pokémon con la habilidad Malhablado
+Malhablado hace que los pokémon vean reducido su ataque en un nivel al atacar al poseedor de la habilidad
+## Pokémon con la habilidad Malhablado
 |  | Pokémon |
 | :---: | :---: | 
 |**Habilidad unitaria** |![](https://images.wikidexcdn.net/mwuploads/wikidex/8/83/latest/20110203200214/Murkrow_NB.gif) ![](https://images.wikidexcdn.net/mwuploads/wikidex/c/c8/latest/20101117190442/Honchkrow_NB.gif)| 
