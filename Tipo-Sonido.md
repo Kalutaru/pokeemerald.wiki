@@ -18,7 +18,7 @@
 | :---: | :---: | :---: | :---: | :---: |
 | Alarma | ![](https://images.wikidexcdn.net/mwuploads/wikidex/9/9b/latest/20140504180925/Tipo_especial.gif) |  120  |  10  | El objetivo recibe daño dos turnos después del uso del movimiento.  |
 | Batería asalto | ![](https://images.wikidexcdn.net/mwuploads/wikidex/0/0f/latest/20140504181227/Tipo_f%C3%ADsico.gif)   |  80  | 10   |  Baja la velocidad del objetivo.  |
-| Ensordecer | https://images.wikidexcdn.net/mwuploads/wikidex/6/68/latest/20141020094029/Tipo_estado.gif |  -- |  20  |  Cambia la habilidad del objetivo por insonorizar.  |
+| Ensordecer | ![](https://images.wikidexcdn.net/mwuploads/wikidex/6/68/latest/20141020094029/Tipo_estado.gif) |  -- |  20  |  Cambia la habilidad del objetivo por insonorizar.  |
 | Himno | ![](https://images.wikidexcdn.net/mwuploads/wikidex/9/9b/latest/20140504180925/Tipo_especial.gif) |  40  |  20  
 | Tocata y fuga |  ![](https://images.wikidexcdn.net/mwuploads/wikidex/0/0f/latest/20140504181227/Tipo_f%C3%ADsico.gif)  |    70| 20   |  Después de atacar, el pokémon se releva por un aliado.  |
 |       |    |    |    |    |
