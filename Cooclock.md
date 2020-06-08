@@ -24,7 +24,7 @@
 
 | Nivel | Movimiento |
 | :---: | :---: | 
-|1|Fortaleza| 
+|1|Defensa Férrea| 
 |1|Placaje| 
 |1|Picoteo| 
 |6|Eco Metálico| 
