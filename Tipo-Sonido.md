@@ -22,31 +22,3 @@
 
 
 
-
-
-
-
-
-|   Alarido |
-|   Alboroto |
-|   Amplificador | 
-| Aullido   |  
-|Campana Cura  | 
-|  Canon   |   
-|      Canto|  
-|   Canto arcaico    | 
-|  Canto mortal    | 
-|   Cháchara  |    
-|  Chirrido  |   
-|  Confidencia  |  
-|       Eco metálico         | 
-|   Eco voz          |   
-|     Estruendo        |   
-|       Fragor escamas      |  
-|       |    |    |    |    |
-|       |    |    |    |    |
-|       |    |    |    |    |
-|       |    |    |    |    |
-|       |    |    |    |    |
-|       |    |    |    |    |
-|       |    |    |    |    |
