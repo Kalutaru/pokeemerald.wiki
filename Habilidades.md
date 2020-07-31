@@ -10,10 +10,20 @@ Los ataques de tipo sonido utilizados por el usuario aumentan su potencia en un 
 
 ## Malhablado
 ### Descripción
-Malhablado hace que los pokémon vean reducido su ataque en un nivel al atacar al poseedor de la habilidad
+Malhablado causa el efecto mofa al enemigo cuando el poseedor de la habilidad entra en combate.
 ## Pokémon con la habilidad Malhablado
 |  | Pokémon |
 | :---: | :---: | 
 |**Habilidad unitaria** |![](https://images.wikidexcdn.net/mwuploads/wikidex/8/83/latest/20110203200214/Murkrow_NB.gif) ![](https://images.wikidexcdn.net/mwuploads/wikidex/c/c8/latest/20101117190442/Honchkrow_NB.gif)| 
 |**Habilidad secundaria** |Ningún pokémon tiene esta habilidad como habilidad secundaria.| 
 |**Habilidad oculta**|![](https://images.wikidexcdn.net/mwuploads/wikidex/f/f8/latest/20101127180724/Chatot_NB.gif)| 
+
+## Luciferina
+### Descripción
+Al usar movimientos de tipo eléctrico disminuye la precisión del objetivo en un nivel.
+## Pokémon con la habilidad Luciferina
+|  | Pokémon |
+| :---: | :---: | 
+|**Habilidad unitaria** |Ningún pokémon tiene esta habilidad como habilidad unitaria.| 
+|**Habilidad secundaria** |![](https://images.wikidexcdn.net/mwuploads/wikidex/6/63/latest/20101101221640/Volbeat_NB.gif) ![](https://images.wikidexcdn.net/mwuploads/wikidex/5/59/latest/20101101221757/Illumise_NB.gif)| 
+|**Habilidad oculta**|![](https://images.wikidexcdn.net/mwuploads/wikidex/f/fc/latest/20101101001719/Chinchou_NB.gif)![](https://images.wikidexcdn.net/mwuploads/wikidex/2/20/latest/20101224122754/Lanturn_NB.gif)| 
